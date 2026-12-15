@@ -40,7 +40,7 @@ Built with Flutter (Dart SDK `^3.7.2`).
 
 ```bash
 git clone https://github.com/serinayoung/Achievo-Mobile-App.git
-cd achievo_mobile_app
+cd Achievo-Mobile-App
 flutter pub get
 flutter run
 ```
