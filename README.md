@@ -39,7 +39,7 @@ Built with Flutter (Dart SDK `^3.7.2`).
 ### Run the app
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/serinayoung/Achievo-Mobile-App.git
 cd achievo_mobile_app
 flutter pub get
 flutter run
@@ -70,14 +70,6 @@ lib/
 ├── voice_input_widget.dart       # Speech-to-text input
 └── widgets/                  # Reusable UI components
 ```
-
-## 📸 Screenshots
-
-<!-- Add screenshots here, e.g.:
-| Home | Shop | Profile |
-|---|---|---|
-| ![Home](screenshots/home.png) | ![Shop](screenshots/shop.png) | ![Profile](screenshots/profile.png) -->
-_Coming soon._
 
 ## 📄 License
 
